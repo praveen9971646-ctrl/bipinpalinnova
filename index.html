@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Innova Cab Service Greater Noida</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<style>
+body{
+  margin:0;
+  font-family:Arial, sans-serif;
+  background:#f4f4f4;
+  color:#000;
+}
+
+header{
+  background:#000;
+  color:#fff;
+  text-align:center;
+  padding:20px;
+}
+
+section{
+  background:#fff;
+  margin:12px;
+  padding:15px;
+  border-radius:10px;
+}
+
+h1,h2,p,li{color:#000;}
+
+header h1, header p{color:#fff;}
+
+.btn{
+  display:inline-block;
+  padding:12px 18px;
+  margin:6px;
+  background:#25D366;
+  color:#fff;
+  text-decoration:none;
+  border-radius:6px;
+  font-weight:bold;
+}
+
+.call{background:#007bff;}
+.lang{background:#ff9800;}
+
+img{
+  width:160px;
+  border-radius:10px;
+  margin:10px;
+}
+
+input{
+  width:100%;
+  padding:10px;
+  margin:6px 0;
+}
+
+footer{
+  text-align:center;
+  font-size:14px;
+  color:#555;
+  padding:12px;
+}
+
+.en{display:block;}
+.hi{display:none;}
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header>
+  <button class="btn lang" onclick="setLang('en')">English</button>
+  <button class="btn lang" onclick="setLang('hi')">हिंदी</button>
+
+  <h1 id="title">Innova Cab Service – Greater Noida</h1>
+  <p id="subtitle">Local | Airport | Outstation | 24x7 Available</p>
+
+  <a class="btn" href="https://wa.me/917518992876">Book on WhatsApp</a>
+  <a class="btn call" href="tel:7518992876">Call Now</a>
+</header>
+
+<!-- SERVICES -->
+<section class="en">
+  <h2>Our Services</h2>
+  <ul>
+    <li>Local City Ride – Greater Noida</li>
+    <li>Airport Pickup & Drop</li>
+    <li>Outstation One Way / Round Trip</li>
+    <li>Full Day Innova Booking</li>
+  </ul>
+</section>
+
+<section class="hi">
+  <h2>हमारी सेवाएं</h2>
+  <ul>
+    <li>ग्रेटर नोएडा लोकल कैब</li>
+    <li>एयरपोर्ट पिकअप और ड्रॉप</li>
+    <li>आउटस्टेशन यात्रा</li>
+    <li>फुल डे इनोवा बुकिंग</li>
+  </ul>
+</section>
+
+<!-- DRIVER DETAILS -->
+<section>
+  <div class="en">
+    <h2>About Driver</h2>
+    <p><b>Name:</b> Bipin Pal (Verified Driver)</p>
+    <p><b>Age:</b> 25 years</p>
+    <p><b>Gender:</b> Male</p>
+    <p><b>Experience:</b> 5+ Years</p>
+    <p><b>Service Area:</b> Greater Noida, Noida, Delhi NCR</p>
+
+    <img src="driver.jpg" alt="Driver Photo">
+    <img src="car.jpg" alt="Innova Car">
+
+    <p>
+      ✔ Clean & Comfortable Innova<br>
+      ✔ Safe & On-Time Service<br>
+      ✔ Direct Booking – No Commission
+    </p>
+  </div>
+
+  <div class="hi">
+    <h2>ड्राइवर की जानकारी</h2>
+    <p><b>नाम:</b> बिपिन पाल (वेरिफाइड ड्राइवर)</p>
+    <p><b>उम्र:</b> 25 साल</p>
+    <p><b>लिंग:</b> पुरुष</p>
+    <p><b>अनुभव:</b> 5+ साल</p>
+    <p><b>सेवा क्षेत्र:</b> ग्रेटर नोएडा, नोएडा, दिल्ली NCR</p>
+
+    <img src="driver.jpg" alt="Driver Photo">
+    <img src="car.jpg" alt="Innova Car">
+
+    <p>
+      ✔ साफ और आरामदायक इनोवा<br>
+      ✔ सुरक्षित और समय पर सेवा<br>
+      ✔ डायरेक्ट बुकिंग – बिना कमीशन
+    </p>
+  </div>
+</section>
+
+<!-- BOOKING -->
+<section>
+  <h2>Book Your Cab / कैब बुक करें</h2>
+  <form onsubmit="sendWA();return false;">
+    <input id="phone" placeholder="Your Mobile Number" required>
+    <input id="pickup" placeholder="Pickup Location" required>
+    <input id="drop" placeholder="Drop Location" required>
+    <input type="date" id="date" required>
+    <button class="btn">Send Booking on WhatsApp</button>
+  </form>
+</section>
+
+<footer>
+© 2026 Innova Cab Service Greater Noida
+</footer>
+
+<script>
+function setLang(lang){
+  if(lang==="hi"){
+    title.innerText="इनोवा कैब सर्विस – ग्रेटर नोएडा";
+    subtitle.innerText="लोकल | एयरपोर्ट | आउटस्टेशन | 24x7 उपलब्ध";
+    document.querySelectorAll('.en').forEach(e=>e.style.display='none');
+    document.querySelectorAll('.hi').forEach(e=>e.style.display='block');
+  }else{
+    title.innerText="Innova Cab Service – Greater Noida";
+    subtitle.innerText="Local | Airport | Outstation | 24x7 Available";
+    document.querySelectorAll('.hi').forEach(e=>e.style.display='none');
+    document.querySelectorAll('.en').forEach(e=>e.style.display='block');
+  }
+}
+
+function sendWA(){
+  let url="https://wa.me/917518992876?text="
+  +"New Innova Cab Booking%0A"
+  +"Mobile: "+phone.value+"%0A"
+  +"Pickup: "+pickup.value+"%0A"
+  +"Drop: "+drop.value+"%0A"
+  +"Date: "+date.value;
+  window.open(url,"_blank");
+}
+</script>
+
+</body>
+</html>
